@@ -1,0 +1,456 @@
+{
+  "sections": {
+    "featured-collections": {
+      "type": "dynamic-featured-collections",
+      "settings": {
+        "heading_color": "#212121",
+        "subheading_color": "#4D4D4D",
+        "background_color": "#F2ECE3",
+        "section_spacing_mobile": 10,
+        "color": "#FFFFFF",
+        "text_alignment": "top-left",
+        "opacity": 42
+      },
+      "blocks": {
+        "collection-1": {
+          "type": "collection",
+          "settings": {}
+        },
+        "collection-2": {
+          "type": "collection",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "collection-1",
+        "collection-2"
+      ]
+    },
+    "highlights-banner": {
+      "type": "dynamic-highlights-banners",
+      "settings": {
+        "background_color": "#E7E1D7",
+        "section_spacing_desktop": 36,
+        "section_spacing_mobile": 20,
+        "text_alignment": "center",
+        "heading_color": "#212121",
+        "color": "#212121",
+        "icon_color": "#212121",
+        "dividers_color": "#D6CFC5",
+        "inner_background_color": "#E7E1D7"
+      },
+      "blocks": {
+        "highlight-1": {
+          "type": "highlight",
+          "settings": {
+            "icon": "icon-delivery",
+            "title": "Free shipping",
+            "text": "<p>When you spend $100+</p>"
+          }
+        },
+        "highlight-2": {
+          "type": "highlight",
+          "settings": {
+            "icon": "icon-cell-phone",
+            "title": "Give us a call",
+            "text": "<p>+1 (201) 555-5555</p>"
+          }
+        },
+        "highlight-3": {
+          "type": "highlight",
+          "settings": {
+            "icon": "icon-chat-alternate",
+            "title": "Chat with us",
+            "text": "<p>We offer 24-hour chat support</p>"
+          }
+        },
+        "highlight-4": {
+          "type": "highlight",
+          "settings": {
+            "icon": "icon-pin",
+            "title": "Locations",
+            "text": "<p>Find a store near you</p>"
+          }
+        }
+      },
+      "block_order": [
+        "highlight-1",
+        "highlight-2",
+        "highlight-3",
+        "highlight-4"
+      ]
+    },
+    "collection-list": {
+      "type": "dynamic-collection-list",
+      "settings": {
+        "heading_color": "#212121",
+        "section_spacing_mobile": 30,
+        "layout_collection_max_width": 1600,
+        "desktop_collection_max_width": 500,
+        "mobile_collections_per_row": 2
+      },
+      "blocks": {
+        "collection-1": {
+          "type": "collection"
+        },
+        "collection-2": {
+          "type": "collection"
+        },
+        "collection-3": {
+          "type": "collection"
+        },
+        "collection-4": {
+          "type": "collection"
+        },
+        "collection-5": {
+          "type": "collection"
+        },
+        "collection-6": {
+          "type": "collection"
+        }
+      },
+      "block_order": [
+        "collection-1",
+        "collection-2",
+        "collection-3",
+        "collection-4",
+        "collection-5",
+        "collection-6"
+      ]
+    },
+    "grid": {
+      "type": "dynamic-promo-grid",
+      "settings": {
+        "heading_color": "#212121",
+        "background_color": "#F2ECE3",
+        "section_spacing_mobile": 30
+      },
+      "blocks": {
+        "grid-1": {
+          "type": "promotion",
+          "settings": {
+            "preheading_color": "#FFFFFF",
+            "heading_color": "#FFFFFF",
+            "text_color": "#FFFFFF",
+            "text_alignment": "bottom-left",
+            "background": "#000000",
+            "opacity": 40
+          }
+        },
+        "grid-2": {
+          "type": "promotion",
+          "settings": {
+            "preheading_color": "#FFFFFF",
+            "heading_color": "#FFFFFF",
+            "text_color": "#FFFFFF",
+            "text_alignment": "bottom-left",
+            "background": "#000000",
+            "opacity": 40
+          }
+        }
+      },
+      "block_order": [
+        "grid-1",
+        "grid-2"
+      ]
+    },
+    "featured-collection": {
+      "type": "dynamic-featured-collection",
+      "settings": {
+        "heading_color": "#212121",
+        "background_color": "#F2ECE3",
+        "section_spacing_mobile": 30
+      },
+      "blocks": {
+        "title-card-1": {
+          "type": "title_card",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title-card-1"
+      ]
+    },
+    "rich-text-1": {
+      "type": "dynamic-rich-text",
+      "settings": {
+        "background_color": "#F2ECE3",
+        "section_spacing_desktop": 26,
+        "section_spacing_mobile": 14
+      },
+      "blocks": {
+        "text-1": {
+          "type": "text",
+          "settings": {
+            "title": "Rich text",
+            "text": "<p>Use this section to welcome customers to your store, say a bit about your brand, or share news and seasonal promotions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text-1"
+      ]
+    },
+    "testimonials": {
+      "type": "dynamic-testimonials",
+      "settings": {
+        "title_color": "#212121",
+        "subtitle_color": "#212121",
+        "background_color": "#E7E1D7",
+        "spacing_mobile": 30
+      },
+      "blocks": {
+        "testimonial-1": {
+          "type": "testimonial",
+          "settings": {}
+        },
+        "testimonial-2": {
+          "type": "testimonial",
+          "settings": {}
+        },
+        "testimonial-3": {
+          "type": "testimonial",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "testimonial-1",
+        "testimonial-2",
+        "testimonial-3"
+      ]
+    },
+    "video": {
+      "type": "dynamic-video",
+      "settings": {
+        "heading_color": "#212121",
+        "section_spacing_mobile": 30,
+        "aspect_ratio": "21-9",
+        "position": "top-center",
+        "opacity": 20
+      }
+    },
+    "grid-2": {
+      "type": "dynamic-promo-grid",
+      "settings": {
+        "heading_color": "#212121",
+        "background_color": "#F2ECE3",
+        "section_spacing_mobile": 30
+      },
+      "blocks": {
+        "grid-1": {
+          "type": "promotion",
+          "settings": {
+            "preheading_color": "#FFFFFF",
+            "heading_color": "#FFFFFF",
+            "text_color": "#FFFFFF",
+            "text_alignment": "bottom-left",
+            "background": "#000000",
+            "opacity": 40
+          }
+        },
+        "grid-2": {
+          "type": "promotion",
+          "settings": {
+            "preheading_color": "#FFFFFF",
+            "heading_color": "#FFFFFF",
+            "text_color": "#FFFFFF",
+            "text_alignment": "bottom-left",
+            "background": "#000000",
+            "opacity": 40
+          }
+        }
+      },
+      "block_order": [
+        "grid-1",
+        "grid-2"
+      ]
+    },
+    "featured-collection-2": {
+      "type": "dynamic-featured-collection",
+      "settings": {
+        "heading_color": "#212121",
+        "background_color": "#F2ECE3",
+        "section_spacing_mobile": 30
+      },
+      "blocks": {
+        "title-card-1": {
+          "type": "title_card",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title-card-1"
+      ]
+    },
+    "rich-text-2": {
+      "type": "dynamic-rich-text",
+      "settings": {
+        "background_color": "#F2ECE3",
+        "section_spacing_desktop": 26,
+        "section_spacing_mobile": 14
+      },
+      "blocks": {
+        "text-1": {
+          "type": "text",
+          "settings": {
+            "title": "Rich text",
+            "text": "<p>Use this section to welcome customers to your store, say a bit about your brand, or share news and seasonal promotions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text-1"
+      ]
+    },
+    "search": {
+      "type": "dynamic-search",
+      "settings": {
+        "heading_color": "#212121",
+        "subheading_color": "#212121",
+        "background_color": "#E7E1D7",
+        "section_spacing_mobile": 50,
+        "enable_live_search": true,
+        "show-overlay": true,
+        "background": "#FFF9F0",
+        "opacity": 25
+      }
+    },
+    "collection-list-2": {
+      "type": "dynamic-collection-list",
+      "settings": {
+        "heading_color": "#212121",
+        "section_spacing_mobile": 30,
+        "desktop_collections_per_row": 5,
+        "layout_collection_max_width": 1000,
+        "desktop_collection_max_width": 300,
+        "mobile_collections_per_row": 3
+      },
+      "blocks": {
+        "collection-1": {
+          "type": "collection"
+        },
+        "collection-2": {
+          "type": "collection"
+        },
+        "collection-3": {
+          "type": "collection"
+        },
+        "collection-4": {
+          "type": "collection"
+        },
+        "collection-5": {
+          "type": "collection"
+        },
+        "collection-6": {
+          "type": "collection"
+        },
+        "collection-7": {
+          "type": "collection"
+        },
+        "collection-8": {
+          "type": "collection"
+        },
+        "collection-9": {
+          "type": "collection"
+        },
+        "collection-10": {
+          "type": "collection"
+        }
+      },
+      "block_order": [
+        "collection-1",
+        "collection-2",
+        "collection-3",
+        "collection-4",
+        "collection-5",
+        "collection-6",
+        "collection-7",
+        "collection-8",
+        "collection-9",
+        "collection-10"
+      ]
+    },
+    "blog-posts": {
+      "type": "dynamic-blog-posts",
+      "settings": {
+        "heading_color": "#212121",
+        "subheading_color": "#4D4D4D",
+        "background_color": "#F2ECE3",
+        "section_spacing_mobile": 30,
+        "show_author": false
+      }
+    },
+    "newsletter": {
+      "type": "dynamic-newsletter",
+      "settings": {
+        "heading_color": "#212121",
+        "subheading_color": "#212121",
+        "background_color": "#F2ECE3",
+        "section_spacing_mobile": 50
+      }
+    },
+    "highlights-banner-2": {
+      "type": "dynamic-highlights-banners",
+      "settings": {
+        "background_color": "#E7E1D7",
+        "section_spacing_desktop": 36,
+        "section_spacing_mobile": 20,
+        "text_alignment": "center",
+        "heading_color": "#212121",
+        "color": "#212121",
+        "icon_color": "#212121",
+        "dividers_color": "#D6CFC5",
+        "inner_background_color": "#E7E1D7"
+      },
+      "blocks": {
+        "highlight-1": {
+          "type": "highlight",
+          "settings": {
+            "icon": "icon-delivery",
+            "title": "Free shipping",
+            "text": "<p>When you spend $100+</p>"
+          }
+        },
+        "highlight-2": {
+          "type": "highlight",
+          "settings": {
+            "icon": "icon-cell-phone",
+            "title": "Give us a call",
+            "text": "<p>+1 (201) 555-5555</p>"
+          }
+        },
+        "highlight-3": {
+          "type": "highlight",
+          "settings": {
+            "icon": "icon-chat-alternate",
+            "title": "Chat with us",
+            "text": "<p>We offer 24-hour chat support</p>"
+          }
+        }
+      },
+      "block_order": [
+        "highlight-1",
+        "highlight-2",
+        "highlight-3"
+      ]
+    }
+  },
+  "order": [
+    "featured-collections",
+    "highlights-banner",
+    "collection-list",
+    "grid",
+    "featured-collection",
+    "rich-text-1",
+    "testimonials",
+    "video",
+    "grid-2",
+    "featured-collection-2",
+    "rich-text-2",
+    "search",
+    "collection-list-2",
+    "blog-posts",
+    "newsletter",
+    "highlights-banner-2"
+  ]
+}

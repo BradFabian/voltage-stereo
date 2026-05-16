@@ -1,0 +1,47 @@
+{
+  "layout": "quickshop",
+  "sections": {
+    "main": {
+      "type": "quickshop",
+      "blocks": {
+        "title": {
+          "type": "title"
+        },
+        "vendor": {
+          "type": "vendor"
+        },
+        "rating": {
+          "type": "rating"
+        },
+        "price": {
+          "type": "price"
+        },
+        "form": {
+          "type": "form"
+        },
+        "description": {
+          "type": "description"
+        },
+        "view-product-link": {
+          "type": "view-product-link"
+        },
+        "share": {
+          "type": "share"
+        }
+      },
+      "block_order": [
+        "title",
+        "vendor",
+        "rating",
+        "price",
+        "form",
+        "description",
+        "view-product-link",
+        "share"
+      ]
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

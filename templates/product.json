@@ -1,0 +1,60 @@
+{
+  "sections": {
+    "main": {
+      "type": "static-product",
+      "blocks": {
+        "title": {
+          "type": "title"
+        },
+        "vendor": {
+          "type": "vendor"
+        },
+        "rating": {
+          "type": "rating"
+        },
+        "price": {
+          "type": "price"
+        },
+        "form": {
+          "type": "form"
+        },
+        "share": {
+          "type": "share"
+        },
+        "description": {
+          "type": "description"
+        }
+      },
+      "block_order": [
+        "title",
+        "vendor",
+        "rating",
+        "price",
+        "form",
+        "share",
+        "description"
+      ]
+    },
+    "recommendations": {
+      "type": "static-product-recommendations",
+      "settings": {
+        "show_product_recommendations": true
+      }
+    },
+    "product-reviews": {
+      "type": "static-product-reviews"
+    },
+    "recently-viewed": {
+      "type": "static-recently-viewed",
+      "settings": {
+        "enable_recently_viewed_products": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "recommendations",
+    "product-reviews",
+    "recently-viewed"
+  ]
+}

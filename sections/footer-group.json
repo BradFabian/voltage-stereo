@@ -1,0 +1,42 @@
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "footer": {
+      "type": "static-footer",
+      "settings": {},
+      "blocks": {
+        "social": {
+          "type": "social_accounts",
+          "settings": {}
+        },
+        "menu-1": {
+          "type": "menu",
+          "settings": {}
+        },
+        "menu-2": {
+          "type": "menu",
+          "settings": {}
+        },
+        "menu-3": {
+          "type": "menu",
+          "settings": {}
+        },
+        "richtext-1": {
+          "type": "rich_text",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "social",
+        "menu-1",
+        "menu-2",
+        "menu-3",
+        "richtext-1"
+      ]
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

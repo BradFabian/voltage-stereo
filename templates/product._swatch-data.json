@@ -1,0 +1,11 @@
+{
+  "layout": "none",
+  "sections": {
+    "main": {
+      "type": "static-product-swatch-data"
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

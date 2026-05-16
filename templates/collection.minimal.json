@@ -1,0 +1,30 @@
+{
+  "sections": {
+    "main": {
+      "type": "static-collection-minimal"
+    },
+    "static-recently-viewed": {
+      "type": "static-recently-viewed"
+    },
+    "static-collection-promo-grid": {
+      "type": "static-collection-promo-grid",
+      "blocks": {
+        "grid-tile-1": {
+          "type": "promotion"
+        },
+        "grid-tile-2": {
+          "type": "promotion"
+        }
+      },
+      "block_order": [
+        "grid-tile-1",
+        "grid-tile-2"
+      ]
+    }
+  },
+  "order": [
+    "main",
+    "static-recently-viewed",
+    "static-collection-promo-grid"
+  ]
+}

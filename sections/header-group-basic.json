@@ -1,0 +1,33 @@
+{
+  "type": "header",
+  "name": "Header",
+  "sections": {
+    "announcement-bar": {
+      "type": "static-announcement",
+      "settings": {
+        "announcement_background": "#000000"
+      }
+    },
+    "utility-bar": {
+      "type": "static-utility-bar",
+      "settings": {}
+    },
+    "header": {
+      "type": "static-basic-header",
+      "settings": {},
+      "blocks": {
+        "meganav-1": {
+          "type": "meganav_images"
+        }
+      },
+      "block_order": [
+        "meganav-1"
+      ]
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "utility-bar",
+    "header"
+  ]
+}

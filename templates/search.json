@@ -1,0 +1,10 @@
+{
+  "sections": {
+    "main": {
+      "type": "static-search"
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

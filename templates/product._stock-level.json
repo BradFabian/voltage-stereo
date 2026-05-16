@@ -1,0 +1,11 @@
+{
+  "layout": "none",
+  "sections": {
+    "main": {
+      "type": "static-product-stock-level"
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

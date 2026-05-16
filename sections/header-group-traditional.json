@@ -1,0 +1,40 @@
+{
+  "type": "header",
+  "name": "Header",
+  "sections": {
+    "announcement-bar": {
+      "type": "static-announcement",
+      "settings": {
+        "announcement_background": "#000000"
+      }
+    },
+    "utility-bar": {
+      "type": "static-utility-bar",
+      "settings": {}
+    },
+    "header": {
+      "type": "static-header",
+      "settings": {
+        "sticky_header": false,
+        "full_width_header": true,
+        "desktop_logo_height": 24,
+        "small_promo_icon": "icon-delivery-alt",
+        "color_smallpromo_text": "#000000",
+        "color_smallpromo_icon": "#000000"
+      },
+      "blocks": {
+        "meganav-1": {
+          "type": "meganav_images"
+        }
+      },
+      "block_order": [
+        "meganav-1"
+      ]
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "utility-bar",
+    "header"
+  ]
+}
